@@ -2,7 +2,7 @@
 Elementos de la arquitectura
 * Dispositivo de cliente: móvil, tablet, etc.
 * Google DialogFlow Services
-* Servidor Java 
+* Spring Boot Java app 
 * API del sistema de información del SAS
  
 
