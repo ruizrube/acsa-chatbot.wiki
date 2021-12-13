@@ -1,4 +1,4 @@
-# Caso de Uso: Título
+# CdU Título
 
 ## Precondiciones:
 * El usuario ha activado el agente conversacional
