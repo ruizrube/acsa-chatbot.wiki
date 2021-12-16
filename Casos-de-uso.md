@@ -4,11 +4,12 @@
 
 ## Poscondiciones:
 
+## Activación
+* Se dispara el evento WELCOME
 
 ## Escenario principal
-1. Se dispara el evento WELCOME
-2. El agente dice: _Hola soy tu agente conversacional..._
-3. El agente dice: _Para interactuar conmigo puedes..._ 
+1. El agente dice: _Hola soy tu agente conversacional..._
+2. El agente dice: _Para interactuar conmigo puedes..._ 
 
 
 # CdU Identificar Usuario
@@ -16,17 +17,89 @@
 ## Precondiciones:
 
 ## Poscondiciones:
-* Se crea el contexto useridentified
+* Se crea el contexto user-activated
+* Se crea el contexto user-consent
+
+## Activación
+* El usuario dice: _Quiero iniciar sesión_
+* El usuario dice: _Mi DNI es 111_
 
 ## Escenario principal
-1. El usuario dice: Mi DNI es 111
+1. El agente recopila el DNI del usuario
 2. El sistema comprueba que el usuario está registrado en el sistema de salud
-3. El sistema comprueba que el usuario está autorizado para hacer uso del bot
-4. El sistema dice _Hola Usuario, ¿cómo estás?_
+3. El sistema comprueba que el usuario se encuentra activo para hacer uso del bot
+4. El agente dice _Hola Manuel, ¿cómo estás?_
+5. El sistema comprueba que el usuario ha aceptado las condiciones de uso
 
+## Escenario alternativo: faltan datos 
+1. El agente dice: _Necesito que me indiques tu DNI_
+2. El usuario dice: _Mi DNI es 111_
+3. El caso de uso continua en paso 2
 
 ## Escenario alternativo: usuario no existe 
-2a. El usuario no está registrado en el sistema de salud
-3. El sistema dice: _Lo siento, pero no estás registrado en la base de datos de usuarios del servicio andaluz de salud_
+2. El sistema comprueba que el usuario no está registrado en la base de datos
+3. El agente dice: _Lo siento, pero no estás registrado en la base de datos de usuarios del servicio andaluz de salud_
+4. Se cancela el caso de uso
+
+## Escenario alternativo: usuario no activado 
+3. El sistema comprueba que el usuario está autorizado para hacer uso del bot
+4. El sistema dice: _para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora ese proceso?_
+5. El usuario dice: _sí_
+6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
+
+## Escenario alternativo: usuario no acepta las condiciones de uso 
+4. El sistema comprueba que el usuario no ha aceptado las condiciones de uso
+5. El agente dice: _para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
+6. El usuario dice: _sí_
+7. Se lanza el caso de uso [Aceptar condiciones de uso](#cdu-aceptar-condiciones-uso)
 
 
+# CdU Activar usuario
+
+## Precondiciones:
+
+## Poscondiciones:
+* Se crea el contexto user-activated
+
+## Activación
+* El usuario dice: _Quiero recibir el mensaje_
+* El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
+
+## Escenario principal
+1. El sistema dice: _Ahora voy a proceder a enviarte un SMS con un código que deberás dictarme. ¿Estas preparado?_
+2. El usuario dice: _Sí_ 
+3. El sistema envia el SMS de confirmación al usuario
+4. El agente dice: _Te he enviado un SMS. Dime, por favor, el código que has recibido_ 
+5. El usuario dice: _abc_
+6. El sistema valida que el código es correcto
+7. El agente dice: _Muy bien. Su usuario ha sido activado_
+ 
+## Escenario alternativo: código incorrecto
+5. El usuario dice: _uvw_
+6. El sistema comprueba que el código es incorrecto
+7. El agente dice: _Lo siento, pero el código es incorrecto. Repítelo de nuevo_
+Vuelta al paso 5
+ 
+
+
+# CdU Aceptar condiciones de uso
+
+## Precondiciones:
+* El contexto user-activated está activo
+
+## Poscondiciones:
+* Se crea el contexto user-consent
+
+## Activación
+* El usuario dice: _Quiero leer las condiciones de uso_
+* El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
+
+## Escenario principal
+1. El sistema dice: _Ahora voy a proceder a leerte las condiciones de uso.....bla bla. ¿Estás conforme?_ 
+2. El usuario dice: _Sí_ 
+3. El agente dice: _Muy bien. Desde este momento puede hacer gestiones de citas médicas_
+ 
+## Escenario alternativo: usuario rechaza
+2. El usuario dice: _no_
+3. El agente dice: _Lo siento, pero es necesario que aceptes las condiciones de uso para poder gestionar citas._
+4. Se cancela el caso de uso
