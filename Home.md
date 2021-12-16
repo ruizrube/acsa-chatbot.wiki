@@ -3,8 +3,8 @@
 En esta wiki se recoge información de interés para el desarrollo del prototipo de agente conversacional para la gestión de citas de atención primaria. 
 
 El agente conversacional deberá ofrecer soporte para el siguiente conjunto de casos de uso:
-* Consentir condiciones de uso
 * Identificar usuario
+* Consentir condiciones de uso
 * Consultar mis próximas citas
 * Solicitar cita
 * Modificar cita
