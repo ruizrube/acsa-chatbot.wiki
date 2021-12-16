@@ -80,7 +80,38 @@
 7. El agente dice: _Lo siento, pero el código es incorrecto. Repítelo de nuevo_
 Vuelta al paso 5
  
+# CdU Solicitar cita
 
+## Precondiciones:
+* El contexto user-activated está activo
+* El contexto user-consent está activo
+
+## Postcondiciones:
+* Se planifica una nueva cita del usuario con su médico
+
+## Activación
+* El usuario dice: _Quiero una cita con mi médico_
+* El usuario dice: _Quiero una cita con el médico el lunes_
+
+## Escenario principal
+1. El sistema comprueba que el usuario no tiene una cita asignada
+2. El sistema propone una cita al usuario en la siguiente fecha disponible
+3. El usuario acepta la fecha propuesta
+4. El sistema asigna la cita al usuario
+ 
+## Escenario alternativo: el usuario propone una fecha en su activación
+2. El sistema comprueba si hay cita disponible en la fecha solicitada
+3. El sistema asigna la cita al usuario
+
+## Escenario alternativo: el usuario rechaza la fecha propuesta
+3. El usuario rechaza la fecha propuesta
+4. Vuelve al paso 2 del escenario principal
+
+## Escenario alternativo: el usuario ya tiene una cita con su médico
+2. Pregunta al usuario si desea cancelar su cita anterior
+3. El usuario indica que sí la quiere cancelar
+4. Caso de Uso anular cita
+5. Volvemos al paso 2 del escenario principal
 
 # CdU Aceptar condiciones de uso
 
@@ -103,3 +134,21 @@ Vuelta al paso 5
 2. El usuario dice: _no_
 3. El agente dice: _Lo siento, pero es necesario que aceptes las condiciones de uso para poder gestionar citas._
 4. Se cancela el caso de uso
+
+# CdU PLANTILLA
+
+## Precondiciones:
+* 
+
+## Poscondiciones:
+* 
+
+## Activación
+* 
+* 
+
+## Escenario principal
+1. 
+ 
+## Escenario alternativo: usuario rechaza
+2. 
