@@ -11,7 +11,7 @@ El agente conversacional deberá ofrecer soporte para el siguiente conjunto de c
   * Solicitar cita
   * Modificar cita
   * Anular cita
-  * Consultar próximas citas
+  * Consultar próxima cita
   * Consultar información de mi centro de salud
 * Generalidades
   * Saludar al usuario
