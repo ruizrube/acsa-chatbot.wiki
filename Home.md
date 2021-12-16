@@ -7,7 +7,7 @@ El agente conversacional deberá ofrecer soporte para el siguiente conjunto de c
   * Identificar usuario
   * Autorizar usuario
   * Consentir condiciones de uso
-* Gestión de citas citas
+* Gestión de citas
   * Solicitar cita
   * Modificar cita
   * Anular cita
