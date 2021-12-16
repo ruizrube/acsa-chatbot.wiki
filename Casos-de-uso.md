@@ -17,8 +17,8 @@
 ## Precondiciones:
 
 ## Poscondiciones:
-* Se crea el contexto user-activated
-* Se crea el contexto user-consent
+* Se activa el contexto user-activated
+* Se activa el contexto user-consent
 
 ## Activación
 * El usuario dice: _Quiero iniciar sesión_
@@ -48,10 +48,10 @@
 6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
 
 ## Escenario alternativo: usuario no acepta las condiciones de uso 
-4. El sistema comprueba que el usuario no ha aceptado las condiciones de uso
-5. El agente dice: _para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
-6. El usuario dice: _sí_
-7. Se lanza el caso de uso [Aceptar condiciones de uso](#cdu-aceptar-condiciones-uso)
+5. El sistema comprueba que el usuario no ha aceptado las condiciones de uso
+6. El agente dice: _para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
+7. El usuario dice: _sí_
+8. Se lanza el caso de uso [Aceptar condiciones de uso](#cdu-aceptar-condiciones-uso)
 
 
 # CdU Activar usuario
@@ -59,7 +59,7 @@
 ## Precondiciones:
 
 ## Poscondiciones:
-* Se crea el contexto user-activated
+* Se activa el contexto user-activated
 
 ## Activación
 * El usuario dice: _Quiero recibir el mensaje_
@@ -88,7 +88,7 @@ Vuelta al paso 5
 * El contexto user-activated está activo
 
 ## Poscondiciones:
-* Se crea el contexto user-consent
+* Se activa el contexto user-consent
 
 ## Activación
 * El usuario dice: _Quiero leer las condiciones de uso_
