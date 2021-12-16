@@ -4,7 +4,7 @@
 
 ## Poscondiciones:
 
-## Activación
+## Activación:
 * Se dispara el evento WELCOME
 
 ## Escenario principal
@@ -20,7 +20,7 @@
 * Se activa el contexto user-activated
 * Se activa el contexto user-consent
 
-## Activación
+## Activación:
 * El usuario dice: _Quiero iniciar sesión_
 * El usuario dice: _Mi DNI es 111_
 
@@ -61,7 +61,7 @@
 ## Poscondiciones:
 * Se activa el contexto user-activated
 
-## Activación
+## Activación:
 * El usuario dice: _Quiero recibir el mensaje_
 * El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
 
@@ -89,7 +89,7 @@ Vuelta al paso 5
 ## Postcondiciones:
 * Se planifica una nueva cita del usuario con su médico
 
-## Activación
+## Activación:
 * El usuario dice: _Quiero una cita con mi médico_
 * El usuario dice: _Quiero una cita con el médico el lunes_
 
@@ -121,7 +121,7 @@ Vuelta al paso 5
 ## Poscondiciones:
 * Se activa el contexto user-consent
 
-## Activación
+## Activación:
 * El usuario dice: _Quiero leer las condiciones de uso_
 * El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
 
@@ -143,7 +143,7 @@ Vuelta al paso 5
 ## Poscondiciones:
 * 
 
-## Activación
+## Activación:
 * 
 * 
 
