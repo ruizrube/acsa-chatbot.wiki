@@ -12,9 +12,10 @@ El agente conversacional deberá ofrecer soporte para el siguiente conjunto de c
   * Modificar cita
   * Anular cita
   * Consultar próxima cita
-  * Consultar información de mi centro de salud
 * Generalidades
   * Saludar al usuario
+  * Despedirse del usuario
   * Recibir ayuda sobre cómo interactuar con el bot
+  * Consultar información de mi centro de salud
 
 Se puede acceder a un entorno de pruebas desde el siguiente [enlace](https://acsa-chatbot.es/).
