@@ -262,6 +262,21 @@ Vuelta al paso 5
 * El usuario dice: _¿Cómo puedo solicitar una cita?_
 * El usuario dice: _ayuda_
 
-
 ### Escenario principal
 1. El agente dice: _Para solicitar cita, solo tienes que decirme quiero una cita y luego yo te propondré algunas fechas y horas posibles_
+
+
+## CdU Consultar centro de salud
+
+### Precondiciones:
+* El contexto user-activated está activo
+* El contexto user-consent está activo
+
+### Poscondiciones:
+
+### Activación:
+* El usuario dice: _¿Donde está mi centro de salud?_
+
+### Escenario principal
+1. El agente dice: _Su centro de salud, Loreto Puntales, se encuentra en la calle Hidroavión Numancia, 0, 11011 Cádiz. Su teléfono de contacto es el 956956956_
+
