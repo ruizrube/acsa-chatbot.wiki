@@ -4,7 +4,7 @@
 
 ### Precondiciones:
 
-### Poscondiciones:
+### Postcondiciones:
 * Se activa el contexto user-activated
 * Se activa el contexto user-consent
 
@@ -47,7 +47,7 @@
 
 ### Precondiciones:
 
-### Poscondiciones:
+### Postcondiciones:
 * Se activa el contexto user-activated
 
 ### Activación:
@@ -76,7 +76,7 @@ Vuelta al paso 5
 ### Precondiciones:
 * El contexto user-activated está activo
 
-### Poscondiciones:
+### Postcondiciones:
 * Se activa el contexto user-consent
 
 ### Activación:
@@ -225,7 +225,7 @@ Vuelta al paso 5
 
 ### Precondiciones:
 
-### Poscondiciones:
+### Postcondiciones:
 
 ### Activación:
 * Se dispara el evento WELCOME
@@ -240,7 +240,7 @@ Vuelta al paso 5
 
 ### Precondiciones:
 
-### Poscondiciones:
+### Postcondiciones:
 
 ### Activación:
 * El usuario dice: _Gracias, adiós_
@@ -256,7 +256,7 @@ Vuelta al paso 5
 
 ### Precondiciones:
 
-### Poscondiciones:
+### Postcondiciones:
 
 ### Activación:
 * El usuario dice: _¿Cómo puedo solicitar una cita?_
@@ -273,7 +273,7 @@ Vuelta al paso 5
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
-### Poscondiciones:
+### Postcondiciones:
 
 ### Activación:
 * El usuario dice: _¿Donde está mi centro de salud?_
