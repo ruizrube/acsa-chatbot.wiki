@@ -57,7 +57,7 @@
 ### Escenario principal
 1. El sistema dice: _Ahora voy a proceder a enviarte un SMS con un código que deberás dictarme. ¿Estas preparado?_
 2. El usuario dice: _Sí_ 
-3. El sistema envia el SMS de confirmación al usuario
+3. El sistema envía el SMS de confirmación al usuario
 4. El agente dice: _Te he enviado un SMS. Dime, por favor, el código que has recibido_ 
 5. El usuario dice: _abc_
 6. El sistema valida que el código es correcto
@@ -106,28 +106,36 @@ Vuelta al paso 5
 * Se planifica una nueva cita del usuario con su médico
 
 ### Activación:
-* El usuario dice: _Quiero una cita con mi médico_
-* El usuario dice: _Quiero una cita con el médico el lunes_
+* El usuario dice: _Quiero pedir una cita con mi médico_
 
 ### Escenario principal
 1. El sistema comprueba que el usuario no tiene una cita asignada
-2. El sistema propone una cita al usuario en la siguiente fecha disponible
-3. El usuario acepta la fecha propuesta
-4. El sistema asigna la cita al usuario
- 
-## Escenario alternativo: el usuario propone una fecha en su activación
-2. El sistema comprueba si hay cita disponible en la fecha solicitada
-3. El sistema asigna la cita al usuario
+2. El agente dice: _Podría ofrecerte cita para el lunes 1 por la mañana, 2 por la mañana, 3 por la tarde u otra fecha, ¿cuál prefieres?_
+3. El usuario dice: _Quiero para el día 1_
+4. El agente dice: _Tengo citas disponible para el lunes 1 a las 08:00, 08:10, 08:20, más tarde u otra fecha_
+5. El usuario dice: _A las 08:00_
+6. El agente dice: _Le voy a confirmar cita para el lunes 1 a las 08:00. ¿La confirmo?_
+7. El usuario dice: _Sí_
+8. El sistema registra la cita en el sistema
 
-### Escenario alternativo: el usuario rechaza la fecha propuesta
-3. El usuario rechaza la fecha propuesta
-4. Vuelve al paso 2 del escenario principal
-
-### Escenario alternativo: el usuario ya tiene una cita con su médico
+### Escenario alternativo: el usuario ya tiene una cita previa
+1. El sistema comprueba que el usuario ya tenía una cita asignada
 2. Pregunta al usuario si desea cancelar su cita anterior
 3. El usuario indica que sí la quiere cancelar
-4. Caso de Uso anular cita
+4. Se lanza el Caso de Uso [Anular Cita](#cdu-anular-cita) 
 5. Volvemos al paso 2 del escenario principal
+
+### Escenario alternativo: el usuario rechaza las fechas propuestas
+3. El usuario dice: _Quiero otra fecha_
+4. Vuelve al paso 2 del escenario principal
+
+### Escenario alternativo: el usuario rechaza las horas propuestas
+3. El usuario dice: _Quiero otra hora_
+4. Vuelve al paso 4 del escenario principal
+
+### Escenario alternativo: el usuario no confirma su selección de fecha/hora
+3. El usuario dice: _no_
+4. Se cancela el caso de uso
 
 ***
 
