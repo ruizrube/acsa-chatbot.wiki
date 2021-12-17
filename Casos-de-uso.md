@@ -30,7 +30,7 @@
 4. Se cancela el caso de uso
 
 ### Escenario alternativo: usuario no activado 
-3. El sistema comprueba que el usuario está autorizado para hacer uso del bot
+3. El sistema comprueba que el usuario está activado para hacer uso del bot
 4. El sistema dice: _para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora ese proceso?_
 5. El usuario dice: _sí_
 6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
