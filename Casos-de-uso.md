@@ -1,71 +1,60 @@
-# CdU Saludar al Usuario
+# Gestión de usuarios
 
-## Precondiciones:
+## CdU Identificar Usuario
 
-## Poscondiciones:
+### Precondiciones:
 
-## Activación:
-* Se dispara el evento WELCOME
-
-## Escenario principal
-1. El agente dice: _Hola soy tu agente conversacional..._
-2. El agente dice: _Para interactuar conmigo puedes..._ 
-
-
-# CdU Identificar Usuario
-
-## Precondiciones:
-
-## Poscondiciones:
+### Poscondiciones:
 * Se activa el contexto user-activated
 * Se activa el contexto user-consent
 
-## Activación:
+### Activación:
 * El usuario dice: _Quiero iniciar sesión_
 * El usuario dice: _Mi DNI es 111_
 
-## Escenario principal
+### Escenario principal
 1. El agente recopila el DNI del usuario
 2. El sistema comprueba que el usuario está registrado en el sistema de salud
 3. El sistema comprueba que el usuario se encuentra activo para hacer uso del bot
 4. El agente dice _Hola Manuel, ¿cómo estás?_
 5. El sistema comprueba que el usuario ha aceptado las condiciones de uso
 
-## Escenario alternativo: faltan datos 
+### Escenario alternativo: faltan datos 
 1. El agente dice: _Necesito que me indiques tu DNI_
 2. El usuario dice: _Mi DNI es 111_
 3. El caso de uso continua en paso 2
 
-## Escenario alternativo: usuario no existe 
+### Escenario alternativo: usuario no existe 
 2. El sistema comprueba que el usuario no está registrado en la base de datos
 3. El agente dice: _Lo siento, pero no estás registrado en la base de datos de usuarios del servicio andaluz de salud_
 4. Se cancela el caso de uso
 
-## Escenario alternativo: usuario no activado 
+### Escenario alternativo: usuario no activado 
 3. El sistema comprueba que el usuario está autorizado para hacer uso del bot
 4. El sistema dice: _para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora ese proceso?_
 5. El usuario dice: _sí_
 6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
 
-## Escenario alternativo: usuario no acepta las condiciones de uso 
+### Escenario alternativo: usuario no acepta las condiciones de uso 
 5. El sistema comprueba que el usuario no ha aceptado las condiciones de uso
 6. El agente dice: _para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
 7. El usuario dice: _sí_
 8. Se lanza el caso de uso [Aceptar condiciones de uso](#cdu-aceptar-condiciones-uso)
 
+***
 
-# CdU Activar usuario
+## CdU Activar usuario
 
-## Precondiciones:
+### Precondiciones:
 
-## Poscondiciones:
+### Poscondiciones:
 * Se activa el contexto user-activated
 
-## Activación:
+### Activación:
 * El usuario dice: _Quiero recibir el mensaje_
 * El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
 
-## Escenario principal
+### Escenario principal
 1. El sistema dice: _Ahora voy a proceder a enviarte un SMS con un código que deberás dictarme. ¿Estas preparado?_
 2. El usuario dice: _Sí_ 
 3. El sistema envia el SMS de confirmación al usuario
@@ -74,26 +63,53 @@
 6. El sistema valida que el código es correcto
 7. El agente dice: _Muy bien. Su usuario ha sido activado_
  
-## Escenario alternativo: código incorrecto
+### Escenario alternativo: código incorrecto
 5. El usuario dice: _uvw_
 6. El sistema comprueba que el código es incorrecto
 7. El agente dice: _Lo siento, pero el código es incorrecto. Repítelo de nuevo_
 Vuelta al paso 5
  
-# CdU Solicitar cita
+***
 
-## Precondiciones:
+## CdU Aceptar condiciones de uso
+
+### Precondiciones:
+* El contexto user-activated está activo
+
+### Poscondiciones:
+* Se activa el contexto user-consent
+
+### Activación:
+* El usuario dice: _Quiero leer las condiciones de uso_
+* El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
+
+### Escenario principal
+1. El sistema dice: _Ahora voy a proceder a leerte las condiciones de uso.....bla bla. ¿Estás conforme?_ 
+2. El usuario dice: _Sí_ 
+3. El agente dice: _Muy bien. Desde este momento puede hacer gestiones de citas médicas_
+ 
+### Escenario alternativo: usuario rechaza
+2. El usuario dice: _no_
+3. El agente dice: _Lo siento, pero es necesario que aceptes las condiciones de uso para poder gestionar citas._
+4. Se cancela el caso de uso
+
+***
+
+***
+# Gestión de cita
+## CdU Solicitar cita
+### Precondiciones:
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
-## Postcondiciones:
+### Postcondiciones:
 * Se planifica una nueva cita del usuario con su médico
 
-## Activación:
+### Activación:
 * El usuario dice: _Quiero una cita con mi médico_
 * El usuario dice: _Quiero una cita con el médico el lunes_
 
-## Escenario principal
+### Escenario principal
 1. El sistema comprueba que el usuario no tiene una cita asignada
 2. El sistema propone una cita al usuario en la siguiente fecha disponible
 3. El usuario acepta la fecha propuesta
@@ -103,52 +119,121 @@ Vuelta al paso 5
 2. El sistema comprueba si hay cita disponible en la fecha solicitada
 3. El sistema asigna la cita al usuario
 
-## Escenario alternativo: el usuario rechaza la fecha propuesta
+### Escenario alternativo: el usuario rechaza la fecha propuesta
 3. El usuario rechaza la fecha propuesta
 4. Vuelve al paso 2 del escenario principal
 
-## Escenario alternativo: el usuario ya tiene una cita con su médico
+### Escenario alternativo: el usuario ya tiene una cita con su médico
 2. Pregunta al usuario si desea cancelar su cita anterior
 3. El usuario indica que sí la quiere cancelar
 4. Caso de Uso anular cita
 5. Volvemos al paso 2 del escenario principal
 
-# CdU Aceptar condiciones de uso
+***
 
-## Precondiciones:
+## CdU Modificar cita
+
+### Precondiciones:
 * El contexto user-activated está activo
+* El contexto user-consent está activo
 
-## Poscondiciones:
-* Se activa el contexto user-consent
+### Postcondiciones:
+* Se modifica una nueva cita del usuario con su médico
 
-## Activación:
-* El usuario dice: _Quiero leer las condiciones de uso_
-* El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
+### Activación:
+* El usuario dice: _Quiero cambiar una cita con mi médico_
+* El usuario dice: _Quiero mover la cita con el médico al lunes_
 
-## Escenario principal
-1. El sistema dice: _Ahora voy a proceder a leerte las condiciones de uso.....bla bla. ¿Estás conforme?_ 
-2. El usuario dice: _Sí_ 
-3. El agente dice: _Muy bien. Desde este momento puede hacer gestiones de citas médicas_
+### Escenario principal
+1. El sistema comprueba que el usuario tiene una cita asignada
+2. Se llama al CdU _Solicitar cita_ (paso 2)
+3. Se pide confirmación de anulación
+4. Se llama al CdU _Anular cita_ (paso 4)
+
+***
+
+## CdU Anular cita
+
+### Precondiciones:
+* El contexto user-activated está activo
+* El contexto user-consent está activo
+
+### Postcondiciones:
+* Se anula la cita del usuario
+
+### Activación:
+* El usuario dice: _Quiero anular mi cita con el médico_
+
+### Escenario principal
+1. El sistema comprueba que el usuario tiene una cita asignada
+2. El sistema pregunta confirmación de anulación de cita
+3. El usuario confirma la anulación
+4. El sistema elimina la cita de usuario
  
-## Escenario alternativo: usuario rechaza
-2. El usuario dice: _no_
-3. El agente dice: _Lo siento, pero es necesario que aceptes las condiciones de uso para poder gestionar citas._
-4. Se cancela el caso de uso
+### Escenario alternativo: el usuario no tiene cita
+2. El sistema informa al usuario de que no tiene cita y por tanto no hay nada que anular
 
-# CdU PLANTILLA
+### Escenario alternativo: el usuario no confirma la anulación
+3. El usuario cancela la anulación de la cita
 
-## Precondiciones:
+***
+
+## CdU Consultar próxima cita
+
+### Precondiciones:
+* El contexto user-activated está activo
+* El contexto user-consent está activo
+
+### Postcondiciones:
+
+### Activación:
+* El usuario dice: _Cuando es mi cita con mi médico_
+* El usuario dice: _Quiero una cita con el médico el lunes_
+
+### Escenario principal
+1. El sistema comprueba que el usuario tiene una cita asignada
+2. El sistema indica la fecha y hora de la cita
+ 
+### Escenario alternativo: el usuario no tiene cita con el médico
+2. El sistema indica al usuario que no tiene cita
+3. El sistema pregunta si desea solicitar una cita
+4. En caso afirmativo, se invoca al CdU _Solicitar cita_
+
+***
+
+***
+
+# Generalidades
+
+## CdU Saludar al Usuario
+
+### Precondiciones:
+
+### Poscondiciones:
+
+### Activación:
+* Se dispara el evento WELCOME
+
+### Escenario principal
+1. El agente dice: _Hola soy tu agente conversacional..._
+2. El agente dice: _Para interactuar conmigo puedes..._ 
+
+
+## CdU PLANTILLA
+
+### Precondiciones:
 * 
 
-## Poscondiciones:
+### Poscondiciones:
 * 
 
-## Activación:
+### Activación:
 * 
 * 
 
-## Escenario principal
+### Escenario principal
 1. 
  
-## Escenario alternativo: usuario rechaza
+### Escenario alternativo: usuario rechaza
 2. 
+***
