@@ -217,23 +217,3 @@ Vuelta al paso 5
 ### Escenario principal
 1. El agente dice: _Hola soy tu agente conversacional..._
 2. El agente dice: _Para interactuar conmigo puedes..._ 
-
-
-## CdU PLANTILLA
-
-### Precondiciones:
-* 
-
-### Poscondiciones:
-* 
-
-### Activación:
-* 
-* 
-
-### Escenario principal
-1. 
- 
-### Escenario alternativo: usuario rechaza
-2. 
-***
