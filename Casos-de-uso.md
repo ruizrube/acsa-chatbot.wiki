@@ -265,6 +265,7 @@ Vuelta al paso 5
 ### Escenario principal
 1. El agente dice: _Para solicitar cita, solo tienes que decirme quiero una cita y luego yo te propondré algunas fechas y horas posibles_
 
+***
 
 ## CdU Consultar centro de salud
 
