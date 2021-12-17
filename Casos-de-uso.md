@@ -236,6 +236,22 @@ Vuelta al paso 5
 
 ***
 
+## CdU Despedirse del Usuario
+
+### Precondiciones:
+
+### Poscondiciones:
+
+### Activación:
+* El usuario dice: _Gracias, adiós_
+
+### Escenario principal
+1. El agente dice: _Que pase un buen día_
+2. Se cierra la sesión con el bot 
+
+***
+
+
 ## CdU Recibir Ayuda
 
 ### Precondiciones:
@@ -244,7 +260,7 @@ Vuelta al paso 5
 
 ### Activación:
 * El usuario dice: _¿Cómo puedo solicitar una cita?_
-* El usuario dice: _¿Cómo puedo cambiar una cita?_
+* El usuario dice: _ayuda_
 
 
 ### Escenario principal
