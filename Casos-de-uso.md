@@ -149,14 +149,19 @@ Vuelta al paso 5
 * Se modifica una nueva cita del usuario con su médico
 
 ### Activación:
-* El usuario dice: _Quiero cambiar una cita con mi médico_
+* El usuario dice: _Quiero cambiar mi cita con mi médico_
 * El usuario dice: _Quiero mover la cita con el médico al lunes_
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. Se llama al CdU _Solicitar cita_ (paso 2)
-3. Se pide confirmación de anulación
-4. Se llama al CdU _Anular cita_ (paso 4)
+2. Se llama al caso de uso [Solicitar Cita](#cdu-solicitar-cita) (pasos 2-6)
+3. Se llama al caso de uso [Anular Cita](#cdu-anular-cita) (paso 4)
+4. El agente dice: _Hemos anulado la cita que usted tenía previamente_
+
+### Escenario alternativo: el usuario no tiene cita
+1. El sistema comprueba que el usuario no tiene ninguna cita asignada
+2. El agente dice: _No tiene ninguna cita y por tanto no hay nada que modificar_
+3. Se cancela el caso de uso
 
 ***
 
@@ -174,15 +179,17 @@ Vuelta al paso 5
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. El sistema pregunta confirmación de anulación de cita
-3. El usuario confirma la anulación
-4. El sistema elimina la cita de usuario
+2. El agente dice: _¿Está seguro de anular su cita del día 3 de enero a las 12:00?_
+3. El usuario dice: _sí_
+4. El sistema elimina la cita del usuario
  
 ### Escenario alternativo: el usuario no tiene cita
-2. El sistema informa al usuario de que no tiene cita y por tanto no hay nada que anular
+2. El agente dice: _No tiene ninguna cita anterior y por tanto no hay nada que anular_
+3. Se cancela el caso de uso
 
 ### Escenario alternativo: el usuario no confirma la anulación
-3. El usuario cancela la anulación de la cita
+3. El usuario dice: _no_
+4. Se cancela el caso de uso
 
 ***
 
