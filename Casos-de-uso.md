@@ -217,3 +217,15 @@ Vuelta al paso 5
 ### Escenario principal
 1. El agente dice: _Hola soy tu agente conversacional..._
 2. El agente dice: _Para interactuar conmigo puedes..._ 
+
+***
+
+## CdU Recibir ayuda de cómo interactuar con el bot
+### Precondiciones:
+### Poscondiciones:
+
+### Activación:
+* El usuario pregunta _¿Cómo puedo interactuar con el chatbot?_
+
+### Escenario principal
+1. El agente le responde con las instrucciones de interacción.
