@@ -16,6 +16,6 @@ El agente conversacional deberá ofrecer soporte para el siguiente conjunto de c
   * Saludar al usuario
   * Despedirse del usuario
   * Recibir ayuda
-  * Consultar información de mi centro de salud
+  * Consultar centro de salud
 
 Se puede acceder a un entorno de pruebas desde el siguiente [enlace](https://acsa-chatbot.es/).
