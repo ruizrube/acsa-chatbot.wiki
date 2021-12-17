@@ -120,10 +120,11 @@ Vuelta al paso 5
 
 ### Escenario alternativo: el usuario ya tiene una cita previa
 1. El sistema comprueba que el usuario ya tenía una cita asignada
-2. Pregunta al usuario si desea cancelar su cita anterior
-3. El usuario indica que sí la quiere cancelar
-4. Se lanza el Caso de Uso [Anular Cita](#cdu-anular-cita) 
-5. Volvemos al paso 2 del escenario principal
+2. Pregunta al usuario si desea modificar su cita anterior
+3. El usuario indica que sí la quiere modificar
+4. Vuelve al escenario principal (pasos 2-8)
+5. Se llama al caso de uso para anular la cita anterior [Anular Cita](#cdu-anular-cita) (paso 4)
+6. El agente dice: _Se ha eliminado su cita anterior_
 
 ### Escenario alternativo: el usuario rechaza las fechas propuestas
 3. El usuario dice: _Quiero otra fecha_
@@ -154,8 +155,8 @@ Vuelta al paso 5
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. Se llama al caso de uso [Solicitar Cita](#cdu-solicitar-cita) (pasos 2-6)
-3. Se llama al caso de uso [Anular Cita](#cdu-anular-cita) (paso 4)
+2. Se llama al caso de uso [Solicitar Cita](#cdu-solicitar-cita) (pasos 2-8)
+3. Se llama al caso de uso para anular la cita anterior [Anular Cita](#cdu-anular-cita) (paso 4)
 4. El agente dice: _Hemos anulado la cita que usted tenía previamente_
 
 ### Escenario alternativo: el usuario no tiene cita
