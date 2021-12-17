@@ -231,16 +231,20 @@ Vuelta al paso 5
 
 ### Escenario principal
 1. El agente dice: _Hola soy tu agente conversacional..._
-2. El agente dice: _Para interactuar conmigo puedes..._ 
+2. El agente dice: _Puedo ayudarte a pedir cita, cambiarla, etc...._ 
 
 ***
 
-## CdU Recibir ayuda de cómo interactuar con el bot
+## CdU Recibir Ayuda
+
 ### Precondiciones:
+
 ### Poscondiciones:
 
 ### Activación:
-* El usuario pregunta _¿Cómo puedo interactuar con el chatbot?_
+* El usuario dice: _¿Cómo puedo solicitar una cita?_
+* El usuario dice: _¿Cómo puedo cambiar una cita?_
+
 
 ### Escenario principal
-1. El agente le responde con las instrucciones de interacción.
+1. El agente dice: _Para solicitar cita, solo tienes que decirme quiero una cita y luego yo te propondré algunas fechas y horas posibles_
