@@ -114,7 +114,7 @@ Vuelta al paso 5
 3. El usuario dice: _Quiero para el día 1_
 4. El agente dice: _Tengo citas disponible para el lunes 1 a las 08:00, 08:10, 08:20, más tarde u otra fecha_
 5. El usuario dice: _A las 08:00_
-6. El agente dice: _Le voy a confirmar cita para el lunes 1 a las 08:00. ¿La confirmo?_
+6. El agente dice: _Le voy a confirmar cita para el lunes 1 a las 08:00 en su centro de salud Loreto Puntales. ¿La confirmo?_
 7. El usuario dice: _Sí_
 8. El sistema registra la cita en el sistema
 
@@ -203,16 +203,17 @@ Vuelta al paso 5
 
 ### Activación:
 * El usuario dice: _Cuando es mi cita con mi médico_
-* El usuario dice: _Quiero una cita con el médico el lunes_
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. El sistema indica la fecha y hora de la cita
+2. El agente dice: _Su cita es el día 4 a las 14:30 en el centro de salud Loreto Puntales_ 
  
 ### Escenario alternativo: el usuario no tiene cita con el médico
-2. El sistema indica al usuario que no tiene cita
-3. El sistema pregunta si desea solicitar una cita
-4. En caso afirmativo, se invoca al CdU _Solicitar cita_
+1. El sistema comprueba que el usuario no tiene una cita asignada
+2. El agente dice: _Lo siento pero no tiene ninguna cita asignada_
+3. El agente dice: _¿Quiere solicitar una cita?_
+4. En usuario dice: _Sí_
+5. Se invoca al caso de uso [Solicitar Cita](#cdu-solicitar-cita) 
 
 ***
 
