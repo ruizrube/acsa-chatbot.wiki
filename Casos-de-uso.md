@@ -46,6 +46,7 @@
 ## CdU Activar usuario
 
 ### Precondiciones:
+* El contexto user-identified está activo
 
 ### Postcondiciones:
 * Se activa el contexto user-activated
