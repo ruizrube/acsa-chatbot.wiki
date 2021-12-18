@@ -51,23 +51,11 @@
 * Se activa el contexto user-activated
 
 ### Activación:
-* El usuario dice: _Quiero recibir el mensaje_
+* El usuario dice: _Quiero activar mi usuario_
 * El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
 
 ### Escenario principal
-1. El sistema dice: _Ahora voy a proceder a enviarte un SMS con un código que deberás dictarme. ¿Estas preparado?_
-2. El usuario dice: _Sí_ 
-3. El sistema envía el SMS de confirmación al usuario
-4. El agente dice: _Te he enviado un SMS. Dime, por favor, el código que has recibido_ 
-5. El usuario dice: _abc_
-6. El sistema valida que el código es correcto
-7. El agente dice: _Muy bien. Su usuario ha sido activado_
- 
-### Escenario alternativo: código incorrecto
-5. El usuario dice: _uvw_
-6. El sistema comprueba que el código es incorrecto
-7. El agente dice: _Lo siento, pero el código es incorrecto. Repítelo de nuevo_
-Vuelta al paso 5
+1. El agente dice: _Ahora voy a proceder a activar su usuario. Espere unos instantes... Ya está activado_
  
 ***
 
