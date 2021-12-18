@@ -16,7 +16,7 @@
 1. El agente recopila el DNI del usuario
 2. El sistema comprueba que el usuario está registrado en el sistema de salud
 3. El sistema comprueba que el usuario se encuentra activo para hacer uso del bot
-4. El agente dice _Hola Manuel, ¿cómo estás?_
+4. El agente dice _Hola Manuel, ¿cómo puedo ayudarte?_
 5. El sistema comprueba que el usuario ha aceptado las condiciones de uso
 
 ### Escenario alternativo: faltan datos 
@@ -31,13 +31,13 @@
 
 ### Escenario alternativo: usuario no activado 
 3. El sistema comprueba que el usuario está activado para hacer uso del bot
-4. El sistema dice: _para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora ese proceso?_
+4. El sistema dice: _Para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora el proceso de activación?_
 5. El usuario dice: _sí_
 6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
 
 ### Escenario alternativo: usuario no acepta las condiciones de uso 
 5. El sistema comprueba que el usuario no ha aceptado las condiciones de uso
-6. El agente dice: _para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
+6. El agente dice: _Para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
 7. El usuario dice: _sí_
 8. Se lanza el caso de uso [Aceptar condiciones de uso](#cdu-aceptar-condiciones-uso)
 
