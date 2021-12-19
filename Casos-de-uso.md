@@ -63,6 +63,7 @@
 ## CdU Aceptar condiciones de uso
 
 ### Precondiciones:
+* El contexto user-identified está activo
 * El contexto user-activated está activo
 
 ### Postcondiciones:
@@ -88,6 +89,7 @@
 # Gestión de cita
 ## CdU Solicitar cita
 ### Precondiciones:
+* El contexto user-identified está activo
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
@@ -132,6 +134,7 @@
 ## CdU Modificar cita
 
 ### Precondiciones:
+* El contexto user-identified está activo
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
@@ -158,6 +161,7 @@
 ## CdU Anular cita
 
 ### Precondiciones:
+* El contexto user-identified está activo
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
@@ -186,6 +190,7 @@
 ## CdU Consultar próxima cita
 
 ### Precondiciones:
+* El contexto user-identified está activo
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
@@ -260,6 +265,7 @@
 ## CdU Consultar centro de salud
 
 ### Precondiciones:
+* El contexto user-identified está activo
 * El contexto user-activated está activo
 * El contexto user-consent está activo
 
