@@ -101,8 +101,8 @@
 
 ### Escenario principal
 1. El sistema comprueba que el usuario no tiene una cita asignada
-2. El agente dice: _¿Cómo desea la cita, presencial o telefónica?
-3. El usuario dice: En el centro de salud
+2. El agente dice: _¿Cómo desea la cita, presencial o telefónica?_
+3. El usuario dice: _En el centro de salud_
 4. El agente dice: _Podría ofrecerte cita para el lunes 1 por la mañana, 2 por la mañana, 3 por la tarde u otra fecha, ¿cuál prefieres?_
 5. El usuario dice: _Quiero para el día 1_
 6. El agente dice: _Tengo citas disponible para el lunes 1 a las 08:00, 08:10, 08:20, más tarde u otra fecha, ¿cuál prefieres?_
