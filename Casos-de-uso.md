@@ -101,33 +101,33 @@
 
 ### Escenario principal
 1. El sistema comprueba que el usuario no tiene una cita asignada
-2. El agente dice: _Podría ofrecerte cita para el lunes 1 por la mañana, 2 por la mañana, 3 por la tarde u otra fecha, ¿cuál prefieres?_
-3. El usuario dice: _Quiero para el día 1_
-4. El agente dice: _Tengo citas disponible para el lunes 1 a las 08:00, 08:10, 08:20, más tarde u otra fecha_
-5. El usuario dice: _A las 08:00_
-6. El agente dice: _Le voy a confirmar cita para el lunes 1 a las 08:00 en su centro de salud Loreto Puntales. ¿La confirmo?_
-7. El usuario dice: _Sí_
-8. El sistema registra la cita en el sistema
+2. El agente dice: _¿Cómo desea la cita, presencial o telefónica?
+3. El usuario dice: En el centro de salud
+4. El agente dice: _Podría ofrecerte cita para el lunes 1 por la mañana, 2 por la mañana, 3 por la tarde u otra fecha, ¿cuál prefieres?_
+5. El usuario dice: _Quiero para el día 1_
+6. El agente dice: _Tengo citas disponible para el lunes 1 a las 08:00, 08:10, 08:20, más tarde u otra fecha, ¿cuál prefieres?_
+7. El usuario dice: _A las 08:00_
+8. El agente dice: _Le voy a confirmar cita para el lunes 1 a las 08:00 en su centro de salud Loreto Puntales. ¿La confirmo?_
+9. El usuario dice: _Sí_
+10. El sistema registra la cita en el sistema
 
 ### Escenario alternativo: el usuario ya tiene una cita previa
 1. El sistema comprueba que el usuario ya tenía una cita asignada
-2. Pregunta al usuario si desea modificar su cita anterior
-3. El usuario indica que sí la quiere modificar
-4. Vuelve al escenario principal (pasos 2-8)
-5. Se llama al caso de uso para anular la cita anterior [Anular Cita](#cdu-anular-cita) (paso 4)
-6. El agente dice: _Se ha eliminado su cita anterior_
+2. El agente dice: ¿Quiere modificar su cita anterior?
+3. El usuario dice: _Sí_
+4. Se llama al caso de uso [Modificar Cita](#cdu-modificar-cita) (paso 2)
 
 ### Escenario alternativo: el usuario rechaza las fechas propuestas
-3. El usuario dice: _Quiero otra fecha_
-4. Vuelve al paso 2 del escenario principal
+5. El usuario dice: _Quiero otra fecha_
+6. Vuelve al paso 2 del escenario principal
 
 ### Escenario alternativo: el usuario rechaza las horas propuestas
-3. El usuario dice: _Quiero otra hora_
-4. Vuelve al paso 4 del escenario principal
+7. El usuario dice: _Quiero otra hora_
+8. Vuelve al paso 4 del escenario principal
 
 ### Escenario alternativo: el usuario no confirma su selección de fecha/hora
-3. El usuario dice: _no_
-4. Se cancela el caso de uso
+9. El usuario dice: _no_
+10. Se cancela el caso de uso
 
 ***
 
@@ -147,7 +147,7 @@
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. Se llama al caso de uso [Solicitar Cita](#cdu-solicitar-cita) (pasos 2-8)
+2. Se llama al caso de uso [Solicitar Cita](#cdu-solicitar-cita) (pasos 2-10)
 3. Se llama al caso de uso para anular la cita anterior [Anular Cita](#cdu-anular-cita) (paso 4)
 4. El agente dice: _Hemos anulado la cita que usted tenía previamente_
 
