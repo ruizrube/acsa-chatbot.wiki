@@ -173,12 +173,12 @@
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. El agente dice: _¿Está seguro de anular su cita del día 3 de enero a las 12:00?_
+2. El agente dice: _Su próxima cita es el 30 de diciembre a las 12 horas y 34 minutos, mediante llamada telefónica. ¿Desea cancelar la cita?_
 3. El usuario dice: _sí_
-4. El sistema elimina la cita del usuario
+4. El agente dice: _La cita ha sido cancelada_
  
 ### Escenario alternativo: el usuario no tiene cita
-2. El agente dice: _No tiene ninguna cita anterior y por tanto no hay nada que anular_
+2. El agente dice: _No tiene ninguna cita registrada en el sistema._
 3. Se cancela el caso de uso
 
 ### Escenario alternativo: el usuario no confirma la anulación
