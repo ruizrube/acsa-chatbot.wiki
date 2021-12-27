@@ -31,7 +31,7 @@
 
 ### Escenario alternativo: usuario no activado 
 3. El sistema comprueba que el usuario está activado para hacer uso del bot
-4. El sistema dice: _Para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora el proceso de activación?_
+4. El agente dice: _Para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora el proceso de activación?_
 5. El usuario dice: _sí_
 6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
 
@@ -74,7 +74,7 @@
 * El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
 
 ### Escenario principal
-1. El sistema dice: _Ahora voy a proceder a leerte las condiciones de uso.....bla bla. ¿Estás conforme?_ 
+1. El agente dice: _Ahora voy a proceder a leerte las condiciones de uso.....bla bla. ¿Estás conforme?_ 
 2. El usuario dice: _Sí_ 
 3. El agente dice: _Muy bien. Desde este momento puede hacer gestiones de citas médicas_
  
@@ -85,7 +85,33 @@
 
 ***
 
+
+## CdU Revocar condiciones de uso
+
+### Precondiciones:
+* El contexto user-identified está activo
+* El contexto user-activated está activo
+* El contexto user-consented está activo
+
+### Postcondiciones:
+* Se elimina el contexto user-consent
+
+### Activación:
+* El usuario dice: _Quiero revocar las condiciones de uso_
+
+### Escenario principal
+1. El agente dice: _Si revoca su consentimiento no podrá gestionar sus citas médicas. ¿Estás seguro?_ 
+2. El usuario dice: _Sí_ 
+3. El agente dice: _De acuerdo. He tenido en cuenta su solicitud. Para poder gestionar sus citas médicas conmigo en el futuro, tendrás que pedirme que le lea de nuevo las condiciones de uso_
+ 
+### Escenario alternativo: usuario rechaza
+2. El usuario dice: _No_
+3. El agente dice: _De acuerdo._
+4. Se cancela el caso de uso
+
 ***
+***
+
 # Gestión de cita
 ## CdU Solicitar cita
 ### Precondiciones:
@@ -109,7 +135,7 @@
 7. El usuario dice: _A las 08:00_
 8. El agente dice: _Le voy a confirmar cita para el lunes 1 a las 08:00 en su centro de salud Loreto Puntales. ¿La confirmo?_
 9. El usuario dice: _Sí_
-10. El sistema registra la cita en el sistema
+10. El agente dice: _De acuerdo, la cita ha sido registrada correctamente._ 
 
 ### Escenario alternativo: el usuario ya tiene una cita previa
 1. El sistema comprueba que el usuario ya tenía una cita asignada
