@@ -5,19 +5,19 @@
 ### Precondiciones:
 
 ### Postcondiciones:
+* Se activa el contexto user-identified
 * Se activa el contexto user-activated
 * Se activa el contexto user-consent
 
 ### Activación:
 * El usuario dice: _Quiero iniciar sesión_
 * El usuario dice: _Mi DNI es 111_
+* Al validar alguna de las precondiciones de los casos de uso 
 
 ### Escenario principal
 1. El agente recopila el DNI del usuario
 2. El sistema comprueba que el usuario está registrado en el sistema de salud
-3. El sistema comprueba que el usuario se encuentra activo para hacer uso del bot
-4. El agente dice _Hola Manuel, ¿cómo puedo ayudarte?_
-5. El sistema comprueba que el usuario ha aceptado las condiciones de uso
+3. El agente dice _Hola, ¿cómo puedo ayudarte?_
 
 ### Escenario alternativo: faltan datos 
 1. El agente dice: _Necesito que me indiques tu DNI_
@@ -29,17 +29,6 @@
 3. El agente dice: _Lo siento, pero no estás registrado en la base de datos de usuarios del servicio andaluz de salud_
 4. Se cancela el caso de uso
 
-### Escenario alternativo: usuario no activado 
-3. El sistema comprueba que el usuario está activado para hacer uso del bot
-4. El agente dice: _Para poder gestionar tus citas, debo asegurar que hablo con la persona correcta. ¿Quieres realizar ahora el proceso de activación?_
-5. El usuario dice: _sí_
-6. Se lanza caso de uso [Activar Usuario](#cdu-activar-usuario)
-
-### Escenario alternativo: usuario no acepta las condiciones de uso 
-5. El sistema comprueba que el usuario no ha aceptado las condiciones de uso
-6. El agente dice: _Para poder gestionar tus citas, debes aceptar las condiciones de uso. ¿Quieres realizar ahora ese proceso?_
-7. El usuario dice: _sí_
-8. Se lanza el caso de uso [Aceptar condiciones de uso](#cdu-aceptar-condiciones-uso)
 
 ***
 
@@ -53,7 +42,7 @@
 
 ### Activación:
 * El usuario dice: _Quiero activar mi usuario_
-* El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
+* Al validar alguna de las precondiciones de los casos de uso 
 
 ### Escenario principal
 1. El agente dice: _Ahora voy a proceder a activar su usuario. Espere unos instantes... Ya está activado_
@@ -70,7 +59,8 @@
 
 ### Activación:
 * El usuario dice: _Quiero leer las condiciones de uso_
-* El CdU [Identificar Usuario](#cdu-identificar-usuario) lo ha iniciado
+* Al validar alguna de las precondiciones de los casos de uso 
+
 
 ### Escenario principal
 1. El agente dice: _Ahora voy a proceder a leerte las condiciones de uso.....bla bla. ¿Estás conforme?_ 
