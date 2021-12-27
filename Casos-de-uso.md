@@ -64,7 +64,6 @@
 
 ### Precondiciones:
 * El contexto user-identified está activo
-* El contexto user-activated está activo
 
 ### Postcondiciones:
 * Se activa el contexto user-consent
