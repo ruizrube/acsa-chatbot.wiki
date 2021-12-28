@@ -132,6 +132,10 @@
 3. El usuario dice: _Sí_
 4. Se llama al caso de uso [Modificar Cita](#cdu-modificar-cita) (paso 2)
 
+### Escenario alternativo: no quedan más fechas que ofrecer al usuario
+4. El agente dice: _no hay mas fechas disponibles_
+5. Se cancela el caso de uso
+
 ### Escenario alternativo: el usuario rechaza las fechas propuestas
 5. El usuario dice: _Quiero otra fecha_
 6. Vuelve al paso 2 del escenario principal
