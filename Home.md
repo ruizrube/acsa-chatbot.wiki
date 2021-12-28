@@ -3,19 +3,8 @@
 En esta wiki se recoge información de interés para el desarrollo del prototipo de agente conversacional para la gestión de citas de atención primaria. 
 
 El agente conversacional deberá ofrecer soporte para el siguiente conjunto de casos de uso:
-* Gestión de usuarios
-  * Identificar usuario
-  * Autorizar usuario
-  * Consentir condiciones de uso
-* Gestión de citas
-  * Solicitar cita
-  * Modificar cita
-  * Anular cita
-  * Consultar próxima cita
-* Generalidades
-  * Saludar al usuario
-  * Despedirse del usuario
-  * Recibir ayuda
-  * Consultar centro de salud
 
-Se puede acceder a un entorno de pruebas desde el siguiente [enlace](https://acsa-chatbot.es/).
+![use case diagram](https://www.plantuml.com/plantuml/png/VP9DRXin38NtEWNhlMzG576dGEf5WJP13g18Z4D4egRw2JhzELMEa8jLzh2sDDDsEOyVtv3YkqfPnroyKs_o8tg4UrTmZCHPENp8a0D4EZnci1JHP0girAZDapuWRAunPNfzOR08TwdeI25ju8S2A0cDJXNPM-HC3sHq_8DiG2SevfOElEUMtLN_vnKtgnbx4iTSoI6m9KE1CSqpN9gEHDjoWy_1_A_b23oX-lMF_GRAUhdSRN1agXvFrTadtU3NKljQxbEmyWGDTnAdRYikhcS6pGPTozJnKt6vOf_ZwyityhhblnICKxj2vRqFl1fSksAhXtQBnxwEYDte7p2DQ2ac18jB-ls4_HCRkgS8kwcQ2_8HtVZt-GVa74DrXTCqmW-EcCnn1MroYB2HFuBcUWZoyw_rZWDFFfIqnEYSDoleNXIqAyjIF-dxcRnB69MwUCFRdzjjPw2QZxagJLtRTllkdE-kenRQGAzB4jkJgKWIIzMAah4Eb3oraiIdaIGXwsdbyBqi5-v5kMatenpj2jaMxtu3)
+
+(imagen editable desde [PlantUML server](https://www.plantuml.com/plantuml/uml/VP9DRXin38NtEWNhlMzG576dGEf5WJP13g18Z4D4egRw2JhzELMEa8jLzh2sDDDsEOyVtv3YkqfPnroyKs_o8tg4UrTmZCHPENp8a0D4EZnci1JHP0girAZDapuWRAunPNfzOR08TwdeI25ju8S2A0cDJXNPM-HC3sHq_8DiG2SevfOElEUMtLN_vnKtgnbx4iTSoI6m9KE1CSqpN9gEHDjoWy_1_A_b23oX-lMF_GRAUhdSRN1agXvFrTadtU3NKljQxbEmyWGDTnAdRYikhcS6pGPTozJnKt6vOf_ZwyityhhblnICKxj2vRqFl1fSksAhXtQBnxwEYDte7p2DQ2ac18jB-ls4_HCRkgS8kwcQ2_8HtVZt-GVa74DrXTCqmW-EcCnn1MroYB2HFuBcUWZoyw_rZWDFFfIqnEYSDoleNXIqAyjIF-dxcRnB69MwUCFRdzjjPw2QZxagJLtRTllkdE-kenRQGAzB4jkJgKWIIzMAah4Eb3oraiIdaIGXwsdbyBqi5-v5kMatenpj2jaMxtu3))
+
