@@ -128,9 +128,7 @@
 
 ### Escenario alternativo: el usuario ya tiene una cita previa
 1. El sistema comprueba que el usuario ya tenía una cita asignada
-2. El agente dice: ¿Quiere modificar su cita anterior?
-3. El usuario dice: _Sí_
-4. Se llama al caso de uso [Modificar Cita](#cdu-modificar-cita) (paso 2)
+2. Se llama al caso de uso [Modificar Cita](#cdu-modificar-cita) (paso 2)
 
 ### Escenario alternativo: no quedan más fechas que ofrecer al usuario
 4. El agente dice: _no hay mas fechas disponibles_
@@ -166,9 +164,17 @@
 
 ### Escenario principal
 1. El sistema comprueba que el usuario tiene una cita asignada
-2. Se llama al caso de uso [Solicitar Cita](#cdu-solicitar-cita) (pasos 2-10)
-3. Se llama al caso de uso para anular la cita anterior [Anular Cita](#cdu-anular-cita) (paso 4)
-4. El agente dice: _Hemos anulado la cita que usted tenía previamente_
+2. El agente dice: _¿Cómo desea la cita, presencial o telefónica?_
+3. El usuario dice: _En el centro de salud_
+4. El agente dice: _Atención: vamos a modificar la cita que usted ya tiene concertada. Su cita es el lunes 1 a las 8 horas y 15 minutos, en el centro de salud. Podría ofrecerte cita para el lunes 1, martes 2, miércoles 3 u otra fecha, ¿cuál prefieres?_
+5. El usuario dice: _Quiero para el día 1_
+6. El agente dice: _Tengo citas disponible para el lunes 1 a las 08:00, 08:10, 08:20, más tarde u otra fecha, ¿cuál prefieres?_
+7. El usuario dice: _A las 08:00_
+8. El agente dice: _Atención: recuerde que ya tenía una cita concertada. Su cita es el lunes 1 a las 8 horas y 15 minutos, en el centro de salud. Si continua, se anulará dicha cita. Le voy a gestionar una nueva cita para el lunes 1 a las 08:00 en su centro de salud Loreto Puntales. ¿La confirmo?_
+9. El usuario dice: _Sí_
+10. El agente dice: _De acuerdo, la cita ha sido registrada correctamente._ 
+11. Se llama al caso de uso para anular la cita anterior [Anular Cita](#cdu-anular-cita) (paso 4)
+12. El agente dice: _Hemos anulado la cita que usted tenía previamente_
 
 ### Escenario alternativo: el usuario no tiene cita
 1. El sistema comprueba que el usuario no tiene ninguna cita asignada
