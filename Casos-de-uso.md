@@ -1,3 +1,6 @@
+
+![casos de uso](https://github.com/ruizrube/acsa-chatbot/blob/main/wiki/usecases.png)
+
 # Gestión de usuarios
 
 ## CdU Identificar Usuario
