@@ -58,3 +58,13 @@ Aspectos a considerar:
 2. Elimina la cita médica que tienes asignada
 3. Cuando te pida confirmación, cancela la eliminación
 4. Despídete del chatbot
+
+## Caso de prueba 8: Consultar centro de salud
+1. Saluda al chatbot
+2. Consulta cuando es la próxima la cita médica que tienes asignada
+3. Despídete del chatbot
+
+## Caso de prueba 9: Consultar próxima cita
+1. Saluda al chatbot
+2. Pregúntale cuál es tu centro de salud
+3. Despídete del chatbot
