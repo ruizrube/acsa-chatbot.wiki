@@ -22,8 +22,9 @@ Aspectos a considerar:
 1. Saluda al chatbot
 2. Pide una cita médica
 3. Acepta las condiciones (si no lo has hecho anteriormente)
-4. Elige la primera fecha y hora de las ofrecidas por el agente
-5. Despídete del chatbot
+4. La cita médica deberá ser presencial
+5. Elige la primera fecha y hora de las ofrecidas por el agente
+6. Despídete del chatbot
 
 ## Caso de prueba 3: Eliminar cita
 
@@ -36,7 +37,8 @@ Aspectos a considerar:
 1. Saluda al chatbot
 2. Pide una cita médica
 3. Acepta las condiciones (si no lo has hecho anteriormente)
-4. No aceptes las fechas y horas propuestas por el agente, pide que la cita sea algún día de la próxima semana.
+4. La cita médica deberá ser telefónica
+5. No aceptes las fechas y horas propuestas por el agente, pide que la cita sea algún día de la próxima semana.
 5. Despídete del chatbot
 
 ## Caso de prueba 5: Modificación de cita
