@@ -17,7 +17,13 @@ Aspectos a considerar:
 3. No aceptes el consentimiento para el tratamiento de tus datos
 4. Despídete del chatbot
 
-## Caso de prueba 2: Elección primera fecha en solicitud de cita
+## Caso de prueba 2: Pedir ayuda
+
+1. Saluda al chatbot
+2. Pide ayuda al chatbot sobre cómo interactuar con él
+3. Despídete del chatbot
+
+## Caso de prueba 3: Elección primera fecha en solicitud de cita
 
 1. Saluda al chatbot
 2. Pide una cita médica
@@ -26,13 +32,13 @@ Aspectos a considerar:
 5. Elige la primera fecha y hora de las ofrecidas por el agente
 6. Despídete del chatbot
 
-## Caso de prueba 3: Eliminar cita
+## Caso de prueba 4: Eliminar cita
 
 1. Saluda al chatbot
 2. Anula la cita médica solicitada anteriormente
 3. Despídete del chatbot
 
-## Caso de prueba 4: Elección otra fecha en solicitud de cita
+## Caso de prueba 5: Elección otra fecha en solicitud de cita
 
 1. Saluda al chatbot
 2. Pide una cita médica
@@ -41,32 +47,32 @@ Aspectos a considerar:
 5. No aceptes las fechas y horas propuestas por el agente, pide que la cita sea algún día de la próxima semana.
 5. Despídete del chatbot
 
-## Caso de prueba 5: Modificación de cita
+## Caso de prueba 6: Modificación de cita
 
 1. Saluda al chatbot
 2. Modifica la cita médica que tienes asignada
 3. Elige la fecha propuesta pòr el agente, pero coge una hora diferente a las indicadas
 4. Despídete del chatbot
 
-## Caso de prueba 6: Cancelación de modificación de cita
+## Caso de prueba 7: Cancelación de modificación de cita
 
 1. Saluda al chatbot
 2. Modifica de nuevo la cita médica que tienes asignada
 3. No te viene bien ninguna de las fechas propuestas por el agente, así que cancela la modificación
 4. Despídete del chatbot
 
-## Caso de prueba 7: Cancelación de eliminación de cita
+## Caso de prueba 8: Cancelación de eliminación de cita
 1. Saluda al chatbot
 2. Elimina la cita médica que tienes asignada
 3. Cuando te pida confirmación, cancela la eliminación
 4. Despídete del chatbot
 
-## Caso de prueba 8: Consultar centro de salud
+## Caso de prueba 9: Consultar centro de salud
 1. Saluda al chatbot
 2. Consulta cuando es la próxima la cita médica que tienes asignada
 3. Despídete del chatbot
 
-## Caso de prueba 9: Consultar próxima cita
+## Caso de prueba 10: Consultar próxima cita
 1. Saluda al chatbot
 2. Pregúntale cuál es tu centro de salud
 3. Despídete del chatbot
