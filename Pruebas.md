@@ -53,7 +53,7 @@ Aspectos a considerar:
 3. No te viene bien ninguna de las fechas propuestas por el agente, así que cancela la modificación
 4. Despídete del chatbot
 
-## Caso de prueba 7: Eliminación de cita
+## Caso de prueba 7: Cancelación de eliminación de cita
 1. Saluda al chatbot
 2. Elimina la cita médica que tienes asignada
 3. Cuando te pida confirmación, cancela la eliminación
