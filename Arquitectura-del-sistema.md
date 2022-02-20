@@ -4,8 +4,11 @@
 
 # Arquitectura de diseño del Bot Manager Java
 
-## Clases del modelo de dominio
+## Clases del diseño del dominio
 ![ModeloDominio](https://github.com/ruizrube/acsa-chatbot/blob/main/wiki/domain.png)
 
-## Clases de diseño de gestión de citas
-![Citas](https://github.com/ruizrube/acsa-chatbot/blob/main/wiki/appointment_classes.png)
+## Clases de diseño de gestión de intents
+![Citas](https://github.com/ruizrube/acsa-chatbot/blob/main/wiki/intents.png)
+
+## Clases del diseño de MockAPI
+![Citas](https://github.com/ruizrube/acsa-chatbot/blob/main/wiki/mockapi.png)
